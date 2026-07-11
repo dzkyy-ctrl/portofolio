@@ -4,7 +4,8 @@ const nextConfig: NextConfig = {
   output: "export",
   basePath: "/portofolio",
   images: {
-    unoptimized: true,
+    loader: "custom",
+    loaderFile: "./lib/loader.ts",
   },
 };
 
