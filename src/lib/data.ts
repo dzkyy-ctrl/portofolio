@@ -7,7 +7,7 @@ export const personalInfo = {
   bio: "Fullstack developer with experience building modern web applications. Passionate about clean architecture, performant UIs, and great user experiences.",
   email: "dzaky@example.com",
   location: "Indonesia",
-  avatar: "/avatar.jpg",
+  avatar: "/profile.jpeg",
   resumeUrl: "/resume.pdf",
 }
 
